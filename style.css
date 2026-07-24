@@ -1,0 +1,55 @@
+body{
+    height:100vh;
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+    background-color: lavender;
+}
+
+#head{
+    font-size:50px;
+}
+
+#para{
+    width:70%;
+    font-size:24px;
+    line-height:1.6;
+}
+
+#birth{
+    display:none;
+    width:300px;
+    border-radius:20px;
+}
+#btn{
+    position:fixed;
+    bottom:30px;
+    padding:15px 30px;
+    font-size:20px;
+    border-radius:20px;
+}
+@media (max-width:600px){
+
+    #head{
+        font-size:30px;
+    }
+
+    #para{
+        width:90%;
+        font-size:18px;
+    }
+
+    #birth{
+        width:220px;
+    }
+
+    #btn{
+        font-size:16px;
+        padding:12px 20px;
+        bottom:20px;
+    }
+}
